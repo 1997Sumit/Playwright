@@ -10,6 +10,24 @@
   "type": "commonjs",
   "devDependencies": {
     "@playwright/test": "^1.58.0",
-    "@types/node": "^25.1.0"
-  }
+    "@types/node": "^25.2.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "directories": {
+    "test": "tests"
+  },
+  "dependencies": {
+    "playwright": "^1.58.0",
+    "playwright-core": "^1.58.0",
+    "undici-types": "^7.16.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/1997Sumit/Playwright.git"
+  },
+  "bugs": {
+    "url": "https://github.com/1997Sumit/Playwright/issues"
+  },
+  "homepage": "https://github.com/1997Sumit/Playwright#readme"
 }
